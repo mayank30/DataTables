@@ -4,3 +4,5 @@ cdn
 media/js/jquery.dataTables.min.js
 .DS_Store
 Plugins
+config.bat
+node_modules
